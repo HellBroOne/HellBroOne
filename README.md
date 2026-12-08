@@ -84,7 +84,7 @@ Here are some of the projects I've developed or am currently working on.
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HellBroOne&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+[![My GitHub stats](https://github-stats-extended.vercel.app/api?username=hellbroone)](https://github.com/stats-organization/github-stats-extended)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HellBroOne&layout=compact&theme=tokyonight&hide_border=true)
 
