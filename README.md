@@ -68,6 +68,7 @@ Here are some of the projects I've developed or am currently working on.
 |---|---|---|
 | **Barre LaV / BarrReserv** | Web-based class scheduling and reservation management system, including administrative functionality. | React, Django REST Framework, PostgreSQL, Supabase |
 | **Manahuia** | Mobile application focused on nighttime safety, location tracking, and reporting potentially dangerous areas. | Flutter, Dart, Firebase, Google Maps |
+| **Academic Management System** | Web System made with Django to help colleges to manage their student's info. | Python, Django, Javascript, AWS, JWT, Bootstrap |
 | **Personal Portfolio** | Personal website showcasing my background, skills, and software development projects. | React, Tailwind CSS, Framer Motion |
 
 ### 🟡 Currently In Development
