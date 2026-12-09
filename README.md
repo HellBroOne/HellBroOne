@@ -86,7 +86,7 @@ Here are some of the projects I've developed or am currently working on.
 
 [![My GitHub stats](https://github-stats-extended.vercel.app/api?username=hellbroone)](https://github.com/stats-organization/github-stats-extended)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HellBroOne&layout=compact&theme=tokyonight&hide_border=true)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=hellbroone)](https://github.com/stats-organization/github-stats-extended)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=HellBroOne&theme=tokyonight&hide_border=true)
 
@@ -95,7 +95,7 @@ Here are some of the projects I've developed or am currently working on.
 
 ## 📈 Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=HellBroOne&theme=tokyo-night&hide_border=true)
+[![Activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hellbroone&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=HellBroOne&theme=tokyo-night&hide_border=true)
 
 ---
 
